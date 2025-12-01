@@ -1,0 +1,95 @@
+{
+  "collection": "@nestjs/schematics",
+  "monorepo": true,
+  "root": "apps",
+  "sourceRoot": "apps",
+  "generateOptions": {
+    "packageManager": "pnpm"
+  },
+  "projects": {
+    "api-gateway": {
+      "type": "application",
+      "root": "apps/api-gateway",
+      "entryFile": "main",
+      "sourceRoot": "apps/api-gateway/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/api-gateway/tsconfig.app.json"
+      }
+    },
+    "product-grpc": {
+      "type": "application",
+      "root": "apps/product-grpc",
+      "entryFile": "main",
+      "sourceRoot": "apps/product-grpc/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/product-grpc/tsconfig.app.json"
+      }
+    },
+    "product-kafka": {
+      "type": "application",
+      "root": "apps/product-kafka",
+      "entryFile": "main",
+      "sourceRoot": "apps/product-kafka/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/product-kafka/tsconfig.app.json"
+      }
+    },
+    "product-mqtt": {
+      "type": "application",
+      "root": "apps/product-mqtt",
+      "entryFile": "main",
+      "sourceRoot": "apps/product-mqtt/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/product-mqtt/tsconfig.app.json"
+      }
+    },
+    "product-nats": {
+      "type": "application",
+      "root": "apps/product-nats",
+      "entryFile": "main",
+      "sourceRoot": "apps/product-nats/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/product-nats/tsconfig.app.json"
+      }
+    },
+    "product-redis": {
+      "type": "application",
+      "root": "apps/product-redis",
+      "entryFile": "main",
+      "sourceRoot": "apps/product-redis/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/product-redis/tsconfig.app.json"
+      }
+    },
+    "product-rmq": {
+      "type": "application",
+      "root": "apps/product-rmq",
+      "entryFile": "main",
+      "sourceRoot": "apps/product-rmq/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/product-rmq/tsconfig.app.json"
+      }
+    },
+    "product-tcp": {
+      "type": "application",
+      "root": "apps/product-tcp",
+      "entryFile": "main",
+      "sourceRoot": "apps/product-tcp/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/product-tcp/tsconfig.app.json"
+      }
+    },
+    "shared": {
+      "type": "library",
+      "root": "libs/shared",
+      "entryFile": "index",
+      "sourceRoot": "libs/shared/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/shared/tsconfig.lib.json"
+      }
+    }
+  },
+  "compilerOptions": {
+    "webpack": true
+  }
+}
